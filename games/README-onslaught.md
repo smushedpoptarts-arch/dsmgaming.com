@@ -1,4 +1,4 @@
-# Emerald Decay Universe: The Onslaught
+# Emerald Decay: The Onslaught
 
 **Studio:** DSM Games · **Website:** DSM Gaming™ (dsmgaming.com)
 **Rating:** MA — Mature 17+. Not suitable for children.
@@ -17,13 +17,13 @@ The original Emerald Decay Universe game. A particle-drenched horde shooter buil
 - https://dsmgaming.com/games/onslaught.html
 
 ## Updating this build
-Replace `games/onslaught.html` in the repo with the new build. Keep the title "Emerald Decay Universe: The Onslaught" — full name, always.
+Replace `games/onslaught.html` in the repo with the new build. Keep the title "Emerald Decay: The Onslaught" — full name, always.
 
 ## The universe
 Emerald Decay Universe is a Seattle zombie apocalypse told through games, music, and lore:
-- Emerald Decay Universe: The Beginning — flagship extraction RPG (in development)
-- Emerald Decay Universe: The Onslaught — this game
-- Emerald Decay Universe: Ground Zero — Pike Place Market horde shooter
-- Emerald Decay Universe: Underground — Seattle Underground bullet-hell
+- Emerald Decay: The Beginning — flagship extraction RPG (in development)
+- Emerald Decay: The Onslaught — this game
+- Emerald Decay: Ground Zero — Pike Place Market horde shooter
+- Emerald Decay: Underground — Seattle Underground bullet-hell
 
 Support development: https://patreon.dsmgaming.com
