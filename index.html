@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSM Games — Don't Shoot Me Games</title>
+<meta name="description" content="DSM Games. Home of the Emerald Decay Universe — a Seattle zombie apocalypse told through games.">
+<style>
+  :root{
+    --bg:#0b0b0d; --panel:#141418; --ink:#f2efe6; --muted:#a7a29a;
+    --crimson:#e1062c; --emerald:#19e07a; --line:#26262e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);padding:20px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .logo{font-family:Arial,Helvetica,sans-serif;font-weight:900;letter-spacing:.14em;font-size:20px}
+  .logo span{color:var(--crimson)}
+  nav{font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+  nav a{text-decoration:none;color:var(--muted);margin-left:22px}
+  nav a:hover{color:var(--ink)}
+  .hero{padding:96px 0 72px;text-align:center;
+    background:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(25,224,122,.14),transparent 65%),
+               radial-gradient(ellipse 60% 50% at 50% 110%,rgba(225,6,44,.12),transparent 65%)}
+  .kicker{font-family:Arial,Helvetica,sans-serif;letter-spacing:.34em;text-transform:uppercase;font-size:12px;color:var(--emerald)}
+  h1{font-size:clamp(44px,8vw,88px);line-height:1.02;margin:18px 0 10px;font-weight:900}
+  h1 .red{color:var(--crimson)}
+  .tag{font-size:clamp(17px,2.6vw,22px);color:var(--muted);max-width:640px;margin:0 auto}
+  .cta{margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:14px;
+    padding:14px 28px;border-radius:4px;text-decoration:none;border:1px solid var(--line)}
+  .btn.primary{background:var(--crimson);border-color:var(--crimson);color:#fff}
+  .btn.ghost{color:var(--ink)}
+  .btn:hover{filter:brightness(1.15)}
+  section{padding:64px 0}
+  h2{font-family:Arial,Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:15px;color:var(--emerald);margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:26px}
+  .card h3{font-size:22px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .status{font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--crimson);display:block;margin-bottom:12px}
+  .about p{color:var(--muted);max-width:720px;font-size:17px}
+  .about p+p{margin-top:14px}
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">DSM<span>.</span>GAMES</div>
+    <nav>
+      <a href="#games">Games</a>
+      <a href="#universe">Emerald Decay Universe</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Don't Shoot Me Games</div>
+    <h1>SEATTLE FELL.<br><span class="red">PLAY THE DECAY.</span></h1>
+    <p class="tag">The Emerald Decay Universe — one zombie apocalypse, told through every game we make. Different windows. Same dead city.</p>
+    <div class="cta">
+      <a class="btn primary" href="#games">See the games</a>
+      <a class="btn ghost" href="#universe">Enter Emerald Decay Universe</a>
+    </div>
+  </div>
+</div>
+
+<section id="games">
+  <div class="wrap">
+    <h2>The Games</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="status">Flagship — In Development</span>
+        <h3>Emerald Decay Universe: The Beginning</h3>
+        <p>Wake up camping on Bainbridge Island. Your friends are gone, the coffee's still hot, and the ferry to Seattle is running on autopilot. Open-world third-person survival in Unreal Engine 5.</p>
+      </div>
+      <div class="card">
+        <span class="status">Playable Soon</span>
+        <h3>Emerald Decay Universe: The Onslaught</h3>
+        <p>The original. A bare-bones, particle-drenched horde shooter built in raw JavaScript. Seven rewrites deep and still standing.</p>
+      </div>
+      <div class="card">
+        <span class="status">In Development</span>
+        <h3>Emerald Decay Universe: Ground Zero</h3>
+        <p>Top-down 3D auto-shooter at Pike Place Market. One .357 Magnum, no ammo limit — just a reload pause long enough to scare you.</p>
+      </div>
+      <div class="card">
+        <span class="status">In Development</span>
+        <h3>Emerald Decay Universe: Underground</h3>
+        <p>Bullet-hell survival beneath the streets, starting in the Seattle Underground. The city above is dead. Below is worse.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="universe">
+  <div class="wrap about">
+    <h2>Emerald Decay Universe</h2>
+    <p>Emerald Decay is not one game. It's a whole Seattle zombie apocalypse — Pike Place Market, the Gum Wall, Gasworks Park, the Fremont Troll, the Space Needle — and every game is a different window into the same world.</p>
+    <p>Games, lore, graphic novels, and music, all under one roof. This site is the front door. It's just getting built.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <h2>About DSM Games</h2>
+    <p>DSM Games — Don't Shoot Me Games — is an independent game studio in Seattle, Washington, part of the Digital Fusion Foundry entertainment network. Gamepad first. No ads. Nothing ships that we wouldn't play ourselves.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="year"></span> DSM Games · Don't Shoot Me Games · Seattle, WA</div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
